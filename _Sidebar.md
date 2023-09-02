@@ -2,4 +2,5 @@
 - [Step 0 : QApplication](QApplication)
 - [Step 1 : QMainWindow](QMainWindow)
 - [Step 2 : MainWindow Class](MainWindow)
-- [Step 3 : First Menu](MenuEmpty)
+- [Step 3 : First Menu](MenuEmpty)  
+- [Setp 4 : Better Code](MenuBetter)  
