@@ -40,7 +40,8 @@ class MainWindow(QMainWindow):
         top_menu = self.menuBar()   
         top_menu.addAction(self.action1)
 ```  
-
+See the full code in script step4.py  
+  
 Our code is now well organized and will be easier to maintain, add toolbars with teh same actions as our menus and implement new features.  
 
 [Prev](MenuEmpty) | [Next]()
