@@ -1,3 +1,3 @@
 [Home](Home)  
-- [QApplication](Step0)
+- [QApplication](QApplication)
 - [QMainWindow](Step1)
