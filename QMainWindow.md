@@ -15,4 +15,4 @@ except SystemExit:
 This is the MINIMAL python code needed to display an empty window.  
 ![EmptyWindow](./images/MainWindowEmpty.png)
 
-[Prev](QApplication) | [Next](Step2)
+[Prev](QApplication) | [Next](MainWindow)

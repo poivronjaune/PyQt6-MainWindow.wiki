@@ -1,4 +1,4 @@
-### Step 3 - Classes 
+### Step 3 - Classes   
 
 To organize our code for maintainability and ease of use, let's keep our main() function as simple as possible and move our main_window initialization to a class that inherits from PyQt6.QMainWindow.  
 In this class we will use the __init__() constructor to setup some parameters for our window.
@@ -24,10 +24,16 @@ class MainWindow(QMainWindow):
         self.setGeometry(100, 100, 500, 300)
         #self.showMaximized()       
 ```  
-In this class, the constructor __init__() will call the parent (QMainWinsow) class' constructor to create a base MainWindow as defined by the PyQt6 team. Then we add our specific configuration commands.  
-The keyword *self* is a pointer to the instance of our MainWindow and is required to access the instance's attributes and methods (that we will create later)  
-> - self.setWindowTitle('Editor') changes the title of the MainWindow  
-> - self.setGeometry(100, 100, 500, 300) defines the default position and size of our Main Window (TOP, LEFT, WIDTH, HEIGHT)  
+In this class, the constructor __init__(self) will call the parent (QMainWinsow) class' constructor to create a base MainWindow as defined by the PyQt6 package.  
+Then we add our specific configuration commands. 
+
+(Ignore the *args, **kwargs parameters. they are used as best practice in python syntax, they serve a purpose but explantion for this is out of scope for our example)
+
+In object oriented programming, the keyword *self* is actually a pointer to the instance of our MainWindow and is required to access the instance's attributes and methods (that we will create later)  
+> - **self.setWindowTitle('Editor')** calls the method setWindowTitle through the self keyword and changes the title of the MainWindow. this method is inherited from the QMainWindow class when we called super().__init().  
+> - **self.setGeometry(100, 100, 500, 300)** calls another method of defines the default position and size of our Main Window (TOP, LEFT, WIDTH, HEIGHT)  
 > - self.showMaximized() will dispaly the MainWindow full screen but keep the border (to access the window controls to exit, reduce, or get out of full screen)  
 
-![EmptyWindow](./images/README/MainWindowNewTitle.png)
+![EmptyWindow](./images/MainWindowNewTitle.png)  
+  
+[Prev](QMainWindow) | [Next](EmptyMenu)
