@@ -1,4 +1,4 @@
-### Step 3 - Classes   
+### Step 2 - Classes   
 
 To organize our code for maintainability and ease of use, let's keep our main() function as simple as possible and move our main_window initialization to a class that inherits from PyQt6.QMainWindow.  
 In this class we will use the __init__() constructor to setup some parameters for our window.
