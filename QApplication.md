@@ -21,4 +21,4 @@ This code initializes a PyQt6 application (app) with command-line arguments (sys
 
 This simple code will not display anything and will probably hang your command line terminal. We need to setup the window.  
 
-[Prev](Home) | [Next](Step1)
+[Prev](Home) | [Next](QMainWindow)
