@@ -52,34 +52,3 @@ As you can see, this code will get very messy if we create many menu items with 
 In the next step we will propose a more organized code structure...  
 
 [Prev](MainWindow) | [Next](MenuBetter)
-
-
-
-
-------------------------------------
---------------------------------------
-----------------------------------------
-To organize our code for maintainability and ease of use, let's keep our main() function as simple as possible and move our main_window initialization to a class that inherits from PyQt6.QMainWindow.  
-In this class we will use the __init__() constructor to setup some parameters for our window.
-  
-
-```python
-class MainWindow(QMainWindow):
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
-
-        self.setWindowTitle('Editor')
-        self.setGeometry(100, 100, 500, 300)
-        #self.showMaximized()       
-```  
-In this class, the constructor __init__() will call the parent (QMainWinsow) class' constructor to create a base MainWindow as defined by the PyQt6 package.  
-Then we add our specific configuration commands.  
-
-The keyword *self* is a pointer to the instance of our MainWindow and is required to access the instance's attributes and methods (that we will create later)  
-> - self.setWindowTitle('Editor') changes the title of the MainWindow  
-> - self.setGeometry(100, 100, 500, 300) defines the default position and size of our Main Window (TOP, LEFT, WIDTH, HEIGHT)  
-> - self.showMaximized() will dispaly the MainWindow full screen but keep the border (to access the window controls to exit, reduce, or get out of full screen)  
-
-![EmptyWindow](./images/MainWindowNewTitle.png)  
-  
-[Prev](MainWindow) | [Next]()
