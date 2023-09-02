@@ -1,3 +1,5 @@
+### Step 1 - Display an empty window 
+
 We need to create at least one window to be displayed in the event loop. The main window will be an instance of the class QMainWindow.  
 ```python
 app = QApplication(sys.argv)  

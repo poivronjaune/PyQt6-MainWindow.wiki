@@ -1,3 +1,5 @@
+### Step 0 - No window shows up 
+
 Every PyQt6 that uses a QMainWindow Class requires a QApplication that will manage the diaplay, the interactions and the events your project through an event loop. All windows, widgets and other graphical user interfaces will be managed by this loop.
 
 ```python
