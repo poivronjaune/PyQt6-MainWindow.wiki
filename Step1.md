@@ -13,5 +13,5 @@ except SystemExit:
     print('Closing PyQt6 Main Window...')  
 ```
 This is the MINIMAL python code needed to display an empty window.  
-![EmptyWindow](./images/README/MainWindowEmpty.png)
+![EmptyWindow](./images/MainWindowEmpty.png)
 
