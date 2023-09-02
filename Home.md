@@ -18,3 +18,4 @@ Our app code will be divided in 3 parts:
   
 Let's build it step by step...  
   
+Prev | [Next](QApplication)
